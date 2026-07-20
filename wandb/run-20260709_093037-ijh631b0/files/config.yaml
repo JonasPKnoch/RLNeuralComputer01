@@ -1,0 +1,83 @@
+_wandb:
+    value:
+        cli_version: 0.28.0
+        e:
+            h9qn59d6ogfzluoier1q58yuqw8itqla:
+                args:
+                    - --num-tasks
+                    - "25"
+                    - --epochs_per_size
+                    - "10"
+                    - --use_wandb
+                    - "True"
+                codePath: training_routine.py
+                codePathLocal: training_routine.py
+                cpu_count: 2
+                cpu_count_logical: 4
+                disk:
+                    /:
+                        total: "118643875840"
+                        used: "109366943744"
+                email: jpk@csd.uoc.gr
+                executable: C:\Users\JPK\RLNeuralComputer01\.venv\Scripts\python.exe
+                host: DESKTOP-NSGQAF2
+                memory:
+                    total: "8490098688"
+                os: Windows-10-10.0.19045-SP0
+                program: C:\Users\JPK\RLNeuralComputer01\training_routine.py
+                python: CPython 3.13.12
+                root: C:\Users\JPK\RLNeuralComputer01
+                startedAt: "2026-07-09T06:30:37.110346Z"
+                writerId: h9qn59d6ogfzluoier1q58yuqw8itqla
+        m: []
+        python_version: 3.13.12
+        t:
+            "1":
+                - 1
+                - 100
+            "2":
+                - 1
+                - 100
+            "3":
+                - 2
+                - 16
+            "4": 3.13.12
+            "5": 0.28.0
+            "8":
+                - 3
+            "12": 0.28.0
+            "13": windows-amd64
+batch-size:
+    value: 16
+device:
+    value: cpu
+doublings:
+    value: 5
+embedding-dim:
+    value: 16
+entropy-coef:
+    value: 0.01
+epochs_per_size:
+    value: 10
+gamma:
+    value: 0.99
+hidden-dim:
+    value: 64
+initial-task-size:
+    value: 4
+log-every:
+    value: 10
+lr:
+    value: 0.001
+max-steps:
+    value: 64
+num-tasks:
+    value: 25
+seed:
+    value: 0
+step-penalty:
+    value: 0
+task_name:
+    value: parity
+value-coef:
+    value: 0.5

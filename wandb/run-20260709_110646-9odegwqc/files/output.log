@@ -1,0 +1,326 @@
+training on tasks up to size 4
+epoch    1 | mean_reward +0.030 | accuracy 0.515
+epoch   10 | mean_reward +0.060 | accuracy 0.530
+epoch   20 | mean_reward +0.140 | accuracy 0.570
+epoch   30 | mean_reward +0.170 | accuracy 0.585
+epoch   40 | mean_reward +0.340 | accuracy 0.670
+epoch   50 | mean_reward +0.520 | accuracy 0.760
+epoch   60 | mean_reward +0.560 | accuracy 0.780
+epoch   70 | mean_reward +0.570 | accuracy 0.785
+epoch   80 | mean_reward +0.590 | accuracy 0.795
+epoch   90 | mean_reward +0.580 | accuracy 0.790
+epoch  100 | mean_reward +0.580 | accuracy 0.790
+Saved checkpoint to checkpoints\first equals last-500EPOCHS.pt
+--------------------
+TASK NAME: first_eq_last_0, TARGET: 1
+
+V
+111
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+MOVE_RIGHT
+ V
+111
+OBS:1, POS:1, REW:0.0, DON:False, T:1
+
+MOVE_RIGHT
+  V
+111
+OBS:1, POS:2, REW:0.0, DON:False, T:2
+
+MOVE_RIGHT
+   V
+111
+OBS:2, POS:3, REW:0.0, DON:False, T:3
+
+HALT_1
+   V
+111
+OBS:None, POS:3, REW:1.0, DON:True, T:4
+
+training on tasks up to size 8
+epoch    1 | mean_reward +0.530 | accuracy 0.765
+epoch   10 | mean_reward +0.560 | accuracy 0.780
+epoch   20 | mean_reward +0.560 | accuracy 0.780
+epoch   30 | mean_reward +0.570 | accuracy 0.785
+epoch   40 | mean_reward +0.560 | accuracy 0.780
+epoch   50 | mean_reward +0.560 | accuracy 0.780
+epoch   60 | mean_reward +0.570 | accuracy 0.785
+epoch   70 | mean_reward +0.560 | accuracy 0.780
+epoch   80 | mean_reward +0.550 | accuracy 0.775
+epoch   90 | mean_reward +0.560 | accuracy 0.780
+epoch  100 | mean_reward +0.560 | accuracy 0.780
+Saved checkpoint to checkpoints\first equals last-500EPOCHS.pt
+--------------------
+TASK NAME: first_eq_last_0, TARGET: 0
+
+V
+11100
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+MOVE_RIGHT
+ V
+11100
+OBS:1, POS:1, REW:0.0, DON:False, T:1
+
+MOVE_RIGHT
+  V
+11100
+OBS:1, POS:2, REW:0.0, DON:False, T:2
+
+MOVE_RIGHT
+   V
+11100
+OBS:0, POS:3, REW:0.0, DON:False, T:3
+
+MOVE_RIGHT
+    V
+11100
+OBS:0, POS:4, REW:0.0, DON:False, T:4
+
+MOVE_RIGHT
+     V
+11100
+OBS:2, POS:5, REW:0.0, DON:False, T:5
+
+MOVE_RIGHT
+      V
+11100
+OBS:2, POS:6, REW:0.0, DON:False, T:6
+
+HALT_0
+      V
+11100
+OBS:None, POS:6, REW:1.0, DON:True, T:7
+
+training on tasks up to size 16
+epoch    1 | mean_reward +0.560 | accuracy 0.780
+epoch   10 | mean_reward +0.560 | accuracy 0.780
+epoch   20 | mean_reward +0.560 | accuracy 0.780
+epoch   30 | mean_reward +0.560 | accuracy 0.780
+epoch   40 | mean_reward +0.550 | accuracy 0.775
+epoch   50 | mean_reward +0.550 | accuracy 0.775
+epoch   60 | mean_reward +0.560 | accuracy 0.780
+epoch   70 | mean_reward +0.560 | accuracy 0.780
+epoch   80 | mean_reward +0.560 | accuracy 0.780
+epoch   90 | mean_reward +0.560 | accuracy 0.780
+epoch  100 | mean_reward +0.560 | accuracy 0.780
+Saved checkpoint to checkpoints\first equals last-500EPOCHS.pt
+--------------------
+TASK NAME: first_eq_last_0, TARGET: 0
+
+V
+111001100
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+MOVE_RIGHT
+ V
+111001100
+OBS:1, POS:1, REW:0.0, DON:False, T:1
+
+MOVE_RIGHT
+  V
+111001100
+OBS:1, POS:2, REW:0.0, DON:False, T:2
+
+MOVE_RIGHT
+   V
+111001100
+OBS:0, POS:3, REW:0.0, DON:False, T:3
+
+MOVE_RIGHT
+    V
+111001100
+OBS:0, POS:4, REW:0.0, DON:False, T:4
+
+MOVE_RIGHT
+     V
+111001100
+OBS:1, POS:5, REW:0.0, DON:False, T:5
+
+MOVE_RIGHT
+      V
+111001100
+OBS:1, POS:6, REW:0.0, DON:False, T:6
+
+MOVE_RIGHT
+       V
+111001100
+OBS:0, POS:7, REW:0.0, DON:False, T:7
+
+MOVE_RIGHT
+        V
+111001100
+OBS:0, POS:8, REW:0.0, DON:False, T:8
+
+MOVE_RIGHT
+         V
+111001100
+OBS:2, POS:9, REW:0.0, DON:False, T:9
+
+HALT_0
+         V
+111001100
+OBS:None, POS:9, REW:1.0, DON:True, T:10
+
+training on tasks up to size 32
+epoch    1 | mean_reward +0.460 | accuracy 0.730
+epoch   10 | mean_reward +0.460 | accuracy 0.730
+epoch   20 | mean_reward +0.450 | accuracy 0.725
+epoch   30 | mean_reward +0.460 | accuracy 0.730
+epoch   40 | mean_reward +0.460 | accuracy 0.730
+epoch   50 | mean_reward +0.460 | accuracy 0.730
+epoch   60 | mean_reward +0.460 | accuracy 0.730
+epoch   70 | mean_reward +0.460 | accuracy 0.730
+epoch   80 | mean_reward +0.460 | accuracy 0.730
+epoch   90 | mean_reward +0.460 | accuracy 0.730
+epoch  100 | mean_reward +0.460 | accuracy 0.730
+Saved checkpoint to checkpoints\first equals last-500EPOCHS.pt
+--------------------
+TASK NAME: first_eq_last_0, TARGET: 1
+
+V
+1110011001001001
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+MOVE_RIGHT
+ V
+1110011001001001
+OBS:1, POS:1, REW:0.0, DON:False, T:1
+
+MOVE_RIGHT
+  V
+1110011001001001
+OBS:1, POS:2, REW:0.0, DON:False, T:2
+
+MOVE_RIGHT
+   V
+1110011001001001
+OBS:0, POS:3, REW:0.0, DON:False, T:3
+
+MOVE_RIGHT
+    V
+1110011001001001
+OBS:0, POS:4, REW:0.0, DON:False, T:4
+
+MOVE_RIGHT
+     V
+1110011001001001
+OBS:1, POS:5, REW:0.0, DON:False, T:5
+
+MOVE_RIGHT
+      V
+1110011001001001
+OBS:1, POS:6, REW:0.0, DON:False, T:6
+
+MOVE_RIGHT
+       V
+1110011001001001
+OBS:0, POS:7, REW:0.0, DON:False, T:7
+
+MOVE_RIGHT
+        V
+1110011001001001
+OBS:0, POS:8, REW:0.0, DON:False, T:8
+
+MOVE_RIGHT
+         V
+1110011001001001
+OBS:1, POS:9, REW:0.0, DON:False, T:9
+
+MOVE_RIGHT
+          V
+1110011001001001
+OBS:0, POS:10, REW:0.0, DON:False, T:10
+
+MOVE_RIGHT
+           V
+1110011001001001
+OBS:0, POS:11, REW:0.0, DON:False, T:11
+
+MOVE_RIGHT
+            V
+1110011001001001
+OBS:1, POS:12, REW:0.0, DON:False, T:12
+
+MOVE_RIGHT
+             V
+1110011001001001
+OBS:0, POS:13, REW:0.0, DON:False, T:13
+
+MOVE_RIGHT
+              V
+1110011001001001
+OBS:0, POS:14, REW:0.0, DON:False, T:14
+
+MOVE_RIGHT
+               V
+1110011001001001
+OBS:1, POS:15, REW:0.0, DON:False, T:15
+
+MOVE_RIGHT
+                V
+1110011001001001
+OBS:2, POS:16, REW:0.0, DON:False, T:16
+
+HALT_1
+                V
+1110011001001001
+OBS:None, POS:16, REW:1.0, DON:True, T:17
+
+training on tasks up to size 64
+epoch    1 | mean_reward +0.500 | accuracy 0.750
+epoch   10 | mean_reward +0.520 | accuracy 0.760
+epoch   20 | mean_reward +0.520 | accuracy 0.760
+epoch   30 | mean_reward +0.510 | accuracy 0.755
+epoch   40 | mean_reward +0.500 | accuracy 0.750
+epoch   50 | mean_reward +0.510 | accuracy 0.755
+Traceback (most recent call last):
+  File "C:\Users\JPK\RLNeuralComputer01\training_routine.py", line 168, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\JPK\RLNeuralComputer01\training_routine.py", line 145, in main
+    train_increasing_tasks(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        agent,
+        ^^^^^^
+    ...<16 lines>...
+        wandb_run=wandbrun,
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\JPK\RLNeuralComputer01\training_routine.py", line 57, in train_increasing_tasks
+    _, size_history = train(
+                      ~~~~~^
+        agent, tasks, task_name, env, epochs_per_size, batch_size, lr, gamma, value_coef,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        entropy_coef, device, log_every, checkpoint_path, wandb_run)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JPK\RLNeuralComputer01\train.py", line 114, in train
+    batch_loss.backward()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\JPK\RLNeuralComputer01\.venv\Lib\site-packages\torch\_tensor.py", line 623, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, gradient, retain_graph, create_graph, inputs=inputs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\JPK\RLNeuralComputer01\.venv\Lib\site-packages\torch\autograd\__init__.py", line 395, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<5 lines>...
+        accumulate_grad=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\JPK\RLNeuralComputer01\.venv\Lib\site-packages\torch\autograd\graph.py", line 979, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+KeyboardInterrupt

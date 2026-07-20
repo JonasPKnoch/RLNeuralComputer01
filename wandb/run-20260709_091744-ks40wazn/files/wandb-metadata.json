@@ -1,0 +1,32 @@
+{
+  "os": "Windows-10-10.0.19045-SP0",
+  "python": "CPython 3.13.12",
+  "startedAt": "2026-07-09T06:17:44.343583Z",
+  "args": [
+    "--num-tasks",
+    "50",
+    "--epochs_per_size",
+    "25",
+    "--use_wandb",
+    "True"
+  ],
+  "program": "C:\\Users\\JPK\\RLNeuralComputer01\\training_routine.py",
+  "codePath": "training_routine.py",
+  "codePathLocal": "training_routine.py",
+  "email": "jpk@csd.uoc.gr",
+  "root": "C:\\Users\\JPK\\RLNeuralComputer01",
+  "host": "DESKTOP-NSGQAF2",
+  "executable": "C:\\Users\\JPK\\RLNeuralComputer01\\.venv\\Scripts\\python.exe",
+  "cpu_count": 2,
+  "cpu_count_logical": 4,
+  "disk": {
+    "/": {
+      "total": "118643875840",
+      "used": "108346748928"
+    }
+  },
+  "memory": {
+    "total": "8490098688"
+  },
+  "writerId": "cardt6080818bqqissboakjmxbzx8ooa"
+}

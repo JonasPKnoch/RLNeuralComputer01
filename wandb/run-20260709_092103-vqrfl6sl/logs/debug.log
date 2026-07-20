@@ -1,0 +1,7 @@
+2026-07-09 09:21:03,106 INFO    MainThread:2228 [wandb_init.py:setup_run_log_directory():725] Logging user logs to C:\Users\JPK\RLNeuralComputer01\wandb\run-20260709_092103-vqrfl6sl\logs\debug.log
+2026-07-09 09:21:03,106 INFO    MainThread:2228 [wandb_init.py:setup_run_log_directory():726] Logging internal logs to C:\Users\JPK\RLNeuralComputer01\wandb\run-20260709_092103-vqrfl6sl\logs\debug-internal.log
+2026-07-09 09:21:03,107 INFO    MainThread:2228 [wandb_init.py:init():768] calling init triggers
+2026-07-09 09:21:03,107 INFO    MainThread:2228 [wandb_init.py:init():773] wandb.init called with sweep_config: {}
+config: {'num-tasks': 50, 'task': 'All', 'batch-size': 16, 'lr': 0.001, 'gamma': 0.99, 'value-coef': 0.5, 'entropy-coef': 0.01, 'initial-task-size': 4, 'epochs_per_size': 25, 'doublings': 5, 'max-steps': 64, 'step-penalty': 0.0, 'hidden-dim': 64, 'embedding-dim': 16, 'seed': 0, 'device': 'cpu', 'log-every': 10, '_wandb': {}}
+2026-07-09 09:23:29,812 INFO    wandb-AsyncioManager-main:2228 [service_client.py:_forward_responses():122] [no run ID] Reached EOF.
+2026-07-09 09:23:29,813 INFO    wandb-AsyncioManager-main:2228 [mailbox.py:close():154] [no run ID] Closing mailbox, abandoning 2 handles.

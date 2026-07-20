@@ -1,0 +1,1 @@
+{"test_overall_accuracy":0.6,"test_mean_steps":1,"_timestamp":1.7835785148060358e+09,"_wandb":{"runtime":20},"_runtime":20,"_step":4,"task_name":"identical sequences","test_timeout_rate":0,"max_size":64}

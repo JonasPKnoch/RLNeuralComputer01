@@ -1,0 +1,79 @@
+training on tasks up to size 4
+epoch    1 | mean_reward +0.200 | accuracy 0.600
+epoch   10 | mean_reward +0.280 | accuracy 0.640
+Saved checkpoint to checkpoints\palindrome-50EPOCHS.pt
+--------------------
+TASK NAME: palindrome_0, TARGET: 1
+
+V
+111
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+HALT_1
+V
+111
+OBS:None, POS:0, REW:1.0, DON:True, T:1
+
+training on tasks up to size 8
+epoch    1 | mean_reward +0.120 | accuracy 0.560
+epoch   10 | mean_reward +0.120 | accuracy 0.560
+Saved checkpoint to checkpoints\palindrome-50EPOCHS.pt
+--------------------
+TASK NAME: palindrome_1, TARGET: 1
+
+V
+11011
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+HALT_1
+V
+11011
+OBS:None, POS:0, REW:1.0, DON:True, T:1
+
+training on tasks up to size 16
+epoch    1 | mean_reward -0.120 | accuracy 0.440
+epoch   10 | mean_reward +0.120 | accuracy 0.560
+Saved checkpoint to checkpoints\palindrome-50EPOCHS.pt
+--------------------
+TASK NAME: palindrome_3, TARGET: 1
+
+V
+110010011
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+HALT_1
+V
+110010011
+OBS:None, POS:0, REW:1.0, DON:True, T:1
+
+training on tasks up to size 32
+epoch    1 | mean_reward +0.120 | accuracy 0.560
+epoch   10 | mean_reward +0.280 | accuracy 0.640
+Saved checkpoint to checkpoints\palindrome-50EPOCHS.pt
+--------------------
+TASK NAME: palindrome_7, TARGET: 1
+
+V
+1100110000110011
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+HALT_1
+V
+1100110000110011
+OBS:None, POS:0, REW:1.0, DON:True, T:1
+
+training on tasks up to size 64
+epoch    1 | mean_reward +0.520 | accuracy 0.760
+epoch   10 | mean_reward +0.520 | accuracy 0.760
+Saved checkpoint to checkpoints\palindrome-50EPOCHS.pt
+--------------------
+TASK NAME: palindrome_14, TARGET: 1
+
+V
+1100110010010011100100100110011
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+HALT_1
+V
+1100110010010011100100100110011
+OBS:None, POS:0, REW:1.0, DON:True, T:1

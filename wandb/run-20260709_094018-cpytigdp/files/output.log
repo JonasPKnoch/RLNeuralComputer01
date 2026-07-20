@@ -1,0 +1,79 @@
+training on tasks up to size 4
+epoch    1 | mean_reward +0.200 | accuracy 0.600
+epoch   10 | mean_reward +0.360 | accuracy 0.680
+Saved checkpoint to checkpoints\contains 1-50EPOCHS.pt
+--------------------
+TASK NAME: contains_one_0, TARGET: 1
+
+V
+111
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+HALT_1
+V
+111
+OBS:None, POS:0, REW:1.0, DON:True, T:1
+
+training on tasks up to size 8
+epoch    1 | mean_reward +0.520 | accuracy 0.760
+epoch   10 | mean_reward +0.760 | accuracy 0.880
+Saved checkpoint to checkpoints\contains 1-50EPOCHS.pt
+--------------------
+TASK NAME: contains_one_0, TARGET: 1
+
+V
+11100
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+HALT_1
+V
+11100
+OBS:None, POS:0, REW:1.0, DON:True, T:1
+
+training on tasks up to size 16
+epoch    1 | mean_reward +0.760 | accuracy 0.880
+epoch   10 | mean_reward +0.680 | accuracy 0.840
+Saved checkpoint to checkpoints\contains 1-50EPOCHS.pt
+--------------------
+TASK NAME: contains_one_0, TARGET: 1
+
+V
+111001100
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+HALT_1
+V
+111001100
+OBS:None, POS:0, REW:1.0, DON:True, T:1
+
+training on tasks up to size 32
+epoch    1 | mean_reward +0.840 | accuracy 0.920
+epoch   10 | mean_reward +0.840 | accuracy 0.920
+Saved checkpoint to checkpoints\contains 1-50EPOCHS.pt
+--------------------
+TASK NAME: contains_one_0, TARGET: 1
+
+V
+1110011001001001
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+HALT_1
+V
+1110011001001001
+OBS:None, POS:0, REW:1.0, DON:True, T:1
+
+training on tasks up to size 64
+epoch    1 | mean_reward +1.000 | accuracy 1.000
+epoch   10 | mean_reward +1.000 | accuracy 1.000
+Saved checkpoint to checkpoints\contains 1-50EPOCHS.pt
+--------------------
+TASK NAME: contains_one_0, TARGET: 1
+
+V
+1110011001001001100111110010000
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+HALT_1
+V
+1110011001001001100111110010000
+OBS:None, POS:0, REW:1.0, DON:True, T:1

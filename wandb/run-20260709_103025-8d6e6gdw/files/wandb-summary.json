@@ -1,0 +1,1 @@
+{"_timestamp":1.783584404199986e+09,"train_accuracy":0.545,"train_mean_reward":[0.09],"test_mean_steps":2.195,"_runtime":2177,"task_name":"palindrome","train_epoch":100,"max_size":64,"test_overall_accuracy":0.54,"_wandb":{"runtime":2177},"_step":59,"test_timeout_rate":0}

@@ -1,0 +1,169 @@
+training on tasks up to size 4
+epoch    1 | mean_reward +0.040 | accuracy 0.520
+epoch   10 | mean_reward +0.630 | accuracy 0.815
+epoch   20 | mean_reward +0.640 | accuracy 0.820
+epoch   30 | mean_reward +0.630 | accuracy 0.815
+epoch   40 | mean_reward +0.670 | accuracy 0.835
+epoch   50 | mean_reward +0.650 | accuracy 0.825
+epoch   60 | mean_reward +0.650 | accuracy 0.825
+epoch   70 | mean_reward +0.650 | accuracy 0.825
+epoch   80 | mean_reward +0.640 | accuracy 0.820
+epoch   90 | mean_reward +0.640 | accuracy 0.820
+epoch  100 | mean_reward +0.650 | accuracy 0.825
+Saved checkpoint to checkpoints\1-bit sorted-500EPOCHS.pt
+--------------------
+TASK NAME: sorted_1bit_0, TARGET: 1
+
+V
+011
+OBS:0, POS:0, REW:N/A, DON:False, T:0
+
+HALT_1
+V
+011
+OBS:None, POS:0, REW:1.0, DON:True, T:1
+
+training on tasks up to size 8
+epoch    1 | mean_reward +0.290 | accuracy 0.645
+epoch   10 | mean_reward +0.310 | accuracy 0.655
+epoch   20 | mean_reward +0.370 | accuracy 0.685
+epoch   30 | mean_reward +0.490 | accuracy 0.745
+epoch   40 | mean_reward +0.480 | accuracy 0.740
+epoch   50 | mean_reward +0.480 | accuracy 0.740
+epoch   60 | mean_reward +0.470 | accuracy 0.735
+epoch   70 | mean_reward +0.470 | accuracy 0.735
+epoch   80 | mean_reward +0.480 | accuracy 0.740
+epoch   90 | mean_reward +0.480 | accuracy 0.740
+epoch  100 | mean_reward +0.480 | accuracy 0.740
+Saved checkpoint to checkpoints\1-bit sorted-500EPOCHS.pt
+--------------------
+TASK NAME: sorted_1bit_0, TARGET: 1
+
+V
+00111
+OBS:0, POS:0, REW:N/A, DON:False, T:0
+
+HALT_1
+V
+00111
+OBS:None, POS:0, REW:1.0, DON:True, T:1
+
+training on tasks up to size 16
+epoch    1 | mean_reward +0.560 | accuracy 0.780
+epoch   10 | mean_reward +0.560 | accuracy 0.780
+epoch   20 | mean_reward +0.560 | accuracy 0.780
+epoch   30 | mean_reward +0.600 | accuracy 0.800
+epoch   40 | mean_reward +0.690 | accuracy 0.845
+epoch   50 | mean_reward +0.610 | accuracy 0.805
+epoch   60 | mean_reward +0.710 | accuracy 0.855
+epoch   70 | mean_reward +0.720 | accuracy 0.860
+epoch   80 | mean_reward +0.700 | accuracy 0.850
+epoch   90 | mean_reward +0.730 | accuracy 0.865
+epoch  100 | mean_reward +0.720 | accuracy 0.860
+Saved checkpoint to checkpoints\1-bit sorted-500EPOCHS.pt
+--------------------
+TASK NAME: sorted_1bit_0, TARGET: 1
+
+V
+000011111
+OBS:0, POS:0, REW:N/A, DON:False, T:0
+
+MOVE_RIGHT
+ V
+000011111
+OBS:0, POS:1, REW:0.0, DON:False, T:1
+
+MOVE_RIGHT
+  V
+000011111
+OBS:0, POS:2, REW:0.0, DON:False, T:2
+
+HALT_1
+  V
+000011111
+OBS:None, POS:2, REW:1.0, DON:True, T:3
+
+training on tasks up to size 32
+epoch    1 | mean_reward +0.630 | accuracy 0.815
+epoch   10 | mean_reward +0.640 | accuracy 0.820
+epoch   20 | mean_reward +0.670 | accuracy 0.835
+epoch   30 | mean_reward +0.660 | accuracy 0.830
+epoch   40 | mean_reward +0.680 | accuracy 0.840
+epoch   50 | mean_reward +0.660 | accuracy 0.830
+epoch   60 | mean_reward +0.670 | accuracy 0.835
+epoch   70 | mean_reward +0.700 | accuracy 0.850
+epoch   80 | mean_reward +0.660 | accuracy 0.830
+epoch   90 | mean_reward +0.680 | accuracy 0.840
+epoch  100 | mean_reward +0.670 | accuracy 0.835
+Saved checkpoint to checkpoints\1-bit sorted-500EPOCHS.pt
+--------------------
+TASK NAME: sorted_1bit_0, TARGET: 1
+
+V
+0000000011111111
+OBS:0, POS:0, REW:N/A, DON:False, T:0
+
+MOVE_RIGHT
+ V
+0000000011111111
+OBS:0, POS:1, REW:0.0, DON:False, T:1
+
+MOVE_RIGHT
+  V
+0000000011111111
+OBS:0, POS:2, REW:0.0, DON:False, T:2
+
+MOVE_RIGHT
+   V
+0000000011111111
+OBS:0, POS:3, REW:0.0, DON:False, T:3
+
+HALT_1
+   V
+0000000011111111
+OBS:None, POS:3, REW:1.0, DON:True, T:4
+
+training on tasks up to size 64
+epoch    1 | mean_reward +0.800 | accuracy 0.900
+epoch   10 | mean_reward +0.840 | accuracy 0.920
+epoch   20 | mean_reward +0.850 | accuracy 0.925
+epoch   30 | mean_reward +0.840 | accuracy 0.920
+epoch   40 | mean_reward +0.860 | accuracy 0.930
+epoch   50 | mean_reward +0.860 | accuracy 0.930
+epoch   60 | mean_reward +0.850 | accuracy 0.925
+epoch   70 | mean_reward +0.860 | accuracy 0.930
+epoch   80 | mean_reward +0.830 | accuracy 0.915
+epoch   90 | mean_reward +0.850 | accuracy 0.925
+epoch  100 | mean_reward +0.860 | accuracy 0.930
+Saved checkpoint to checkpoints\1-bit sorted-500EPOCHS.pt
+--------------------
+TASK NAME: sorted_1bit_0, TARGET: 1
+
+V
+0000000000000000111111111111111
+OBS:0, POS:0, REW:N/A, DON:False, T:0
+
+MOVE_RIGHT
+ V
+0000000000000000111111111111111
+OBS:0, POS:1, REW:0.0, DON:False, T:1
+
+MOVE_RIGHT
+  V
+0000000000000000111111111111111
+OBS:0, POS:2, REW:0.0, DON:False, T:2
+
+MOVE_RIGHT
+   V
+0000000000000000111111111111111
+OBS:0, POS:3, REW:0.0, DON:False, T:3
+
+MOVE_RIGHT
+    V
+0000000000000000111111111111111
+OBS:0, POS:4, REW:0.0, DON:False, T:4
+
+HALT_1
+    V
+0000000000000000111111111111111
+OBS:None, POS:4, REW:1.0, DON:True, T:5

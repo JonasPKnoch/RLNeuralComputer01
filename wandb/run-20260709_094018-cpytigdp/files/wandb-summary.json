@@ -1,0 +1,1 @@
+{"_timestamp":1.7835792402829354e+09,"test_overall_accuracy":1,"_runtime":19,"task_name":"contains 1","test_timeout_rate":0,"train_epoch":10,"train_mean_reward":[1],"test_mean_steps":1,"_wandb":{"runtime":19},"train_accuracy":1,"_step":14,"max_size":64}

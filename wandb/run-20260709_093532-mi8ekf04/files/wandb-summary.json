@@ -1,0 +1,1 @@
+{"task_name":"1-bit sorted","test_overall_accuracy":0.76,"test_mean_steps":1,"train_epoch":10,"train_mean_reward":[0.76],"test_timeout_rate":0,"_timestamp":1.7835789420582952e+09,"_step":14,"train_accuracy":0.88,"_runtime":8,"max_size":64,"_wandb":{"runtime":8}}
