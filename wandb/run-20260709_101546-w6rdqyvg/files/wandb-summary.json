@@ -1,1 +1,0 @@
-{"_wandb":{"runtime":877},"task_name":"identical sequences","_runtime":877,"train_mean_reward":[0.12],"_timestamp":1.78358222447941e+09,"test_overall_accuracy":0.44,"train_accuracy":0.56,"train_epoch":100,"max_size":64,"test_mean_steps":7.645,"_step":59,"test_timeout_rate":0}

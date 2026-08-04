@@ -1,1 +1,0 @@
-{"max_size":64,"task_name":"parity","_wandb":{"runtime":11},"_runtime":11,"_step":4,"test_overall_accuracy":0.36,"test_timeout_rate":0,"test_mean_steps":1,"_timestamp":1.7835784657785902e+09}

@@ -1,1 +1,0 @@
-{"_step":14,"_wandb":{"runtime":13},"train_mean_reward":[1],"train_accuracy":1,"train_epoch":10,"_timestamp":1.783578635930294e+09,"test_mean_steps":1,"max_size":64,"task_name":"contains 1","test_overall_accuracy":1,"test_timeout_rate":0,"_runtime":13}

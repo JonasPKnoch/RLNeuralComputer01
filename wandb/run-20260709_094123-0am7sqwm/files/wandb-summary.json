@@ -1,1 +1,0 @@
-{"train_mean_reward":[0.04],"train_accuracy":0.52,"_step":14,"train_epoch":10,"test_overall_accuracy":0.6,"test_timeout_rate":0,"max_size":64,"_wandb":{"runtime":11},"_runtime":11,"_timestamp":1.7835792947810245e+09,"task_name":"identical sequences","test_mean_steps":1}

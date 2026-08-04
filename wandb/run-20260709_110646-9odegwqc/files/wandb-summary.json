@@ -1,1 +1,0 @@
-{"test_timeout_rate":0,"max_size":32,"_step":53,"train_epoch":50,"test_mean_steps":9.515,"test_overall_accuracy":0.77,"_runtime":31432,"train_accuracy":0.755,"_timestamp":1.7836158319836786e+09,"_wandb":{"runtime":31432},"train_mean_reward":[0.51],"task_name":"first equals last"}

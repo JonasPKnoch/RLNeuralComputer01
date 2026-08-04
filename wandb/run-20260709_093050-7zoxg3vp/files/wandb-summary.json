@@ -1,1 +1,0 @@
-{"test_timeout_rate":0,"train_epoch":10,"_timestamp":1.7835786623996713e+09,"_wandb":{"runtime":10},"_runtime":10,"_step":14,"train_mean_reward":[0.28],"test_mean_steps":1.36,"max_size":64,"train_accuracy":0.64,"test_overall_accuracy":0.52,"task_name":"first equals last"}
