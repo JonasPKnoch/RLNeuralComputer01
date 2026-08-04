@@ -1,0 +1,439 @@
+training on tasks up to size 4
+epoch    1 | mean_reward +0.120 | accuracy 0.560
+epoch   10 | mean_reward +0.433 | accuracy 0.717
+epoch   20 | mean_reward +0.440 | accuracy 0.720
+epoch   30 | mean_reward +0.433 | accuracy 0.717
+epoch   40 | mean_reward +0.433 | accuracy 0.717
+epoch   50 | mean_reward +0.440 | accuracy 0.720
+epoch   60 | mean_reward +0.440 | accuracy 0.720
+epoch   70 | mean_reward +0.440 | accuracy 0.720
+epoch   80 | mean_reward +0.440 | accuracy 0.720
+epoch   90 | mean_reward +0.440 | accuracy 0.720
+epoch  100 | mean_reward +0.427 | accuracy 0.713
+Saved checkpoint to checkpoints\palindrome-500EPOCHS.pt
+--------------------
+TASK NAME: palindrome_0, TARGET: 1
+
+V
+111
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+HALT_1
+V
+111
+OBS:None, POS:0, REW:1.0, DON:True, T:1
+
+training on tasks up to size 8
+epoch    1 | mean_reward +0.247 | accuracy 0.623
+epoch   10 | mean_reward +0.240 | accuracy 0.620
+epoch   20 | mean_reward +0.260 | accuracy 0.630
+epoch   30 | mean_reward +0.240 | accuracy 0.620
+epoch   40 | mean_reward +0.247 | accuracy 0.623
+epoch   50 | mean_reward +0.247 | accuracy 0.623
+epoch   60 | mean_reward +0.247 | accuracy 0.623
+epoch   70 | mean_reward +0.247 | accuracy 0.623
+epoch   80 | mean_reward +0.247 | accuracy 0.623
+epoch   90 | mean_reward +0.247 | accuracy 0.623
+epoch  100 | mean_reward +0.247 | accuracy 0.623
+Saved checkpoint to checkpoints\palindrome-500EPOCHS.pt
+--------------------
+TASK NAME: palindrome_1, TARGET: 1
+
+V
+11011
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+HALT_1
+V
+11011
+OBS:None, POS:0, REW:1.0, DON:True, T:1
+
+training on tasks up to size 16
+epoch    1 | mean_reward +0.200 | accuracy 0.600
+epoch   10 | mean_reward +0.200 | accuracy 0.600
+epoch   20 | mean_reward +0.200 | accuracy 0.600
+epoch   30 | mean_reward +0.200 | accuracy 0.600
+epoch   40 | mean_reward +0.200 | accuracy 0.600
+epoch   50 | mean_reward +0.200 | accuracy 0.600
+epoch   60 | mean_reward +0.200 | accuracy 0.600
+epoch   70 | mean_reward +0.200 | accuracy 0.600
+epoch   80 | mean_reward +0.200 | accuracy 0.600
+epoch   90 | mean_reward +0.200 | accuracy 0.600
+epoch  100 | mean_reward +0.200 | accuracy 0.600
+Saved checkpoint to checkpoints\palindrome-500EPOCHS.pt
+--------------------
+TASK NAME: palindrome_3, TARGET: 1
+
+V
+110010011
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+HALT_1
+V
+110010011
+OBS:None, POS:0, REW:1.0, DON:True, T:1
+
+training on tasks up to size 32
+epoch    1 | mean_reward +0.073 | accuracy 0.537
+epoch   10 | mean_reward +0.073 | accuracy 0.537
+epoch   20 | mean_reward +0.073 | accuracy 0.537
+epoch   30 | mean_reward +0.073 | accuracy 0.537
+epoch   40 | mean_reward +0.073 | accuracy 0.537
+epoch   50 | mean_reward +0.073 | accuracy 0.537
+epoch   60 | mean_reward +0.073 | accuracy 0.537
+epoch   70 | mean_reward +0.080 | accuracy 0.540
+epoch   80 | mean_reward +0.073 | accuracy 0.537
+epoch   90 | mean_reward +0.073 | accuracy 0.537
+epoch  100 | mean_reward +0.073 | accuracy 0.537
+Saved checkpoint to checkpoints\palindrome-500EPOCHS.pt
+--------------------
+TASK NAME: palindrome_7, TARGET: 1
+
+V
+1100110000110011
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:1
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:2
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:3
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:4
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:5
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:6
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:7
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:8
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:9
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:10
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:11
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:12
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:13
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:14
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:15
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:16
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:17
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:18
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:19
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:20
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:21
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:22
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:23
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:24
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:25
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:26
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:27
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:28
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:29
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:30
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:31
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:32
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:33
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:34
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:35
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:36
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:37
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:38
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:39
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:40
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:41
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:42
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:43
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:44
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:45
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:46
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:47
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:48
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:49
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:50
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:51
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:52
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:53
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:54
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:55
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:56
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:57
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:58
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:59
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:60
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:61
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:62
+
+RESET
+V
+1100110000110011
+OBS:1, POS:0, REW:0.0, DON:False, T:63
+
+RESET
+V
+1100110000110011
+OBS:None, POS:0, REW:-1.0, DON:True, T:64
+
+training on tasks up to size 64
+epoch    1 | mean_reward +0.100 | accuracy 0.550
+epoch   10 | mean_reward +0.107 | accuracy 0.553
+epoch   20 | mean_reward +0.107 | accuracy 0.553
+epoch   30 | mean_reward +0.107 | accuracy 0.553
+epoch   40 | mean_reward +0.113 | accuracy 0.557
+epoch   50 | mean_reward +0.100 | accuracy 0.550
+epoch   60 | mean_reward +0.107 | accuracy 0.553
+epoch   70 | mean_reward +0.113 | accuracy 0.557
+epoch   80 | mean_reward +0.107 | accuracy 0.553
+epoch   90 | mean_reward +0.107 | accuracy 0.553
+epoch  100 | mean_reward +0.107 | accuracy 0.553
+Saved checkpoint to checkpoints\palindrome-500EPOCHS.pt
+--------------------
+TASK NAME: palindrome_14, TARGET: 1
+
+V
+1100110010010011100100100110011
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+HALT_1
+V
+1100110010010011100100100110011
+OBS:None, POS:0, REW:1.0, DON:True, T:1

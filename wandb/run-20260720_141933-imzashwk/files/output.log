@@ -1,0 +1,120 @@
+training on tasks up to size 4
+epoch    1 | mean_reward +0.147 | accuracy 0.573
+epoch  100 | mean_reward +0.440 | accuracy 0.720
+epoch  200 | mean_reward +0.440 | accuracy 0.720
+epoch  300 | mean_reward +0.707 | accuracy 0.853
+epoch  400 | mean_reward +0.713 | accuracy 0.857
+epoch  500 | mean_reward +0.740 | accuracy 0.870
+epoch  600 | mean_reward +0.740 | accuracy 0.870
+Saved checkpoint to checkpoints\palindrome-3600EPOCHS.pt
+--------------------
+TASK NAME: palindrome_0, TARGET: 1
+
+V
+111
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+HALT_1
+V
+111
+OBS:None, POS:0, REW:1.0, DON:True, T:1
+
+training on tasks up to size 8
+epoch    1 | mean_reward +0.453 | accuracy 0.727
+epoch  100 | mean_reward +0.587 | accuracy 0.793
+epoch  200 | mean_reward +0.607 | accuracy 0.803
+epoch  300 | mean_reward +0.607 | accuracy 0.803
+epoch  400 | mean_reward +0.607 | accuracy 0.803
+epoch  500 | mean_reward +0.600 | accuracy 0.800
+epoch  600 | mean_reward +0.613 | accuracy 0.807
+Saved checkpoint to checkpoints\palindrome-3600EPOCHS.pt
+--------------------
+TASK NAME: palindrome_1, TARGET: 1
+
+V
+11011
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+MOVE_RIGHT
+ V
+11011
+OBS:1, POS:1, REW:0.0, DON:False, T:1
+
+MOVE_RIGHT
+  V
+11011
+OBS:0, POS:2, REW:0.0, DON:False, T:2
+
+HALT_1
+  V
+11011
+OBS:None, POS:2, REW:1.0, DON:True, T:3
+
+training on tasks up to size 16
+epoch    1 | mean_reward +0.493 | accuracy 0.747
+epoch  100 | mean_reward +0.540 | accuracy 0.770
+epoch  200 | mean_reward +0.560 | accuracy 0.780
+epoch  300 | mean_reward +0.613 | accuracy 0.807
+epoch  400 | mean_reward +0.687 | accuracy 0.843
+epoch  500 | mean_reward +0.660 | accuracy 0.830
+epoch  600 | mean_reward +0.693 | accuracy 0.847
+Saved checkpoint to checkpoints\palindrome-3600EPOCHS.pt
+--------------------
+TASK NAME: palindrome_3, TARGET: 1
+
+V
+110010011
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+MOVE_RIGHT
+ V
+110010011
+OBS:1, POS:1, REW:0.0, DON:False, T:1
+
+MOVE_RIGHT
+  V
+110010011
+OBS:0, POS:2, REW:0.0, DON:False, T:2
+
+MOVE_RIGHT
+   V
+110010011
+OBS:0, POS:3, REW:0.0, DON:False, T:3
+
+MOVE_RIGHT
+    V
+110010011
+OBS:1, POS:4, REW:0.0, DON:False, T:4
+
+MOVE_RIGHT
+     V
+110010011
+OBS:0, POS:5, REW:0.0, DON:False, T:5
+
+MOVE_RIGHT
+      V
+110010011
+OBS:0, POS:6, REW:0.0, DON:False, T:6
+
+MOVE_RIGHT
+       V
+110010011
+OBS:1, POS:7, REW:0.0, DON:False, T:7
+
+MOVE_RIGHT
+        V
+110010011
+OBS:1, POS:8, REW:0.0, DON:False, T:8
+
+MOVE_RIGHT
+         V
+110010011
+OBS:2, POS:9, REW:0.0, DON:False, T:9
+
+HALT_1
+         V
+110010011
+OBS:None, POS:9, REW:1.0, DON:True, T:10
+
+training on tasks up to size 32
+epoch    1 | mean_reward +0.307 | accuracy 0.653

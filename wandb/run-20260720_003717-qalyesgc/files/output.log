@@ -1,0 +1,510 @@
+training on tasks up to size 4
+epoch    1 | mean_reward +0.040 | accuracy 0.520
+epoch  100 | mean_reward +0.420 | accuracy 0.710
+epoch  200 | mean_reward +0.427 | accuracy 0.713
+epoch  300 | mean_reward +0.713 | accuracy 0.857
+epoch  400 | mean_reward +0.707 | accuracy 0.853
+epoch  500 | mean_reward +0.707 | accuracy 0.853
+epoch  600 | mean_reward +0.707 | accuracy 0.853
+Saved checkpoint to checkpoints\identical sequences-3600EPOCHS.pt
+--------------------
+TASK NAME: identical_seq_0, TARGET: 1
+
+V
+11
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+MOVE_RIGHT
+ V
+11
+OBS:1, POS:1, REW:0.0, DON:False, T:1
+
+MOVE_RIGHT
+  V
+11
+OBS:2, POS:2, REW:0.0, DON:False, T:2
+
+HALT_1
+  V
+11
+OBS:None, POS:2, REW:1.0, DON:True, T:3
+
+training on tasks up to size 8
+epoch    1 | mean_reward +0.387 | accuracy 0.693
+epoch  100 | mean_reward +0.407 | accuracy 0.703
+epoch  200 | mean_reward +0.400 | accuracy 0.700
+epoch  300 | mean_reward +0.420 | accuracy 0.710
+epoch  400 | mean_reward +0.407 | accuracy 0.703
+epoch  500 | mean_reward +0.400 | accuracy 0.700
+epoch  600 | mean_reward +0.413 | accuracy 0.707
+Saved checkpoint to checkpoints\identical sequences-3600EPOCHS.pt
+--------------------
+TASK NAME: identical_seq_1, TARGET: 1
+
+V
+1111
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+MOVE_RIGHT
+ V
+1111
+OBS:1, POS:1, REW:0.0, DON:False, T:1
+
+MOVE_RIGHT
+  V
+1111
+OBS:1, POS:2, REW:0.0, DON:False, T:2
+
+MOVE_RIGHT
+   V
+1111
+OBS:1, POS:3, REW:0.0, DON:False, T:3
+
+MOVE_RIGHT
+    V
+1111
+OBS:2, POS:4, REW:0.0, DON:False, T:4
+
+HALT_1
+    V
+1111
+OBS:None, POS:4, REW:1.0, DON:True, T:5
+
+training on tasks up to size 16
+epoch    1 | mean_reward +0.187 | accuracy 0.593
+epoch  100 | mean_reward +0.233 | accuracy 0.617
+epoch  200 | mean_reward +0.207 | accuracy 0.603
+epoch  300 | mean_reward +0.180 | accuracy 0.590
+epoch  400 | mean_reward +0.147 | accuracy 0.573
+epoch  500 | mean_reward +0.193 | accuracy 0.597
+epoch  600 | mean_reward +0.133 | accuracy 0.567
+Saved checkpoint to checkpoints\identical sequences-3600EPOCHS.pt
+--------------------
+TASK NAME: identical_seq_3, TARGET: 1
+
+V
+11001100
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+MOVE_RIGHT
+ V
+11001100
+OBS:1, POS:1, REW:0.0, DON:False, T:1
+
+MOVE_RIGHT
+  V
+11001100
+OBS:0, POS:2, REW:0.0, DON:False, T:2
+
+MOVE_RIGHT
+   V
+11001100
+OBS:0, POS:3, REW:0.0, DON:False, T:3
+
+HALT_1
+   V
+11001100
+OBS:None, POS:3, REW:1.0, DON:True, T:4
+
+training on tasks up to size 32
+epoch    1 | mean_reward +0.100 | accuracy 0.550
+epoch  100 | mean_reward +0.100 | accuracy 0.550
+epoch  200 | mean_reward +0.193 | accuracy 0.597
+epoch  300 | mean_reward +0.447 | accuracy 0.723
+epoch  400 | mean_reward +0.573 | accuracy 0.787
+epoch  500 | mean_reward +0.707 | accuracy 0.853
+epoch  600 | mean_reward +0.707 | accuracy 0.853
+Saved checkpoint to checkpoints\identical sequences-3600EPOCHS.pt
+--------------------
+TASK NAME: identical_seq_7, TARGET: 1
+
+V
+1100110011001100
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+MOVE_RIGHT
+ V
+1100110011001100
+OBS:1, POS:1, REW:0.0, DON:False, T:1
+
+MOVE_RIGHT
+  V
+1100110011001100
+OBS:0, POS:2, REW:0.0, DON:False, T:2
+
+MOVE_RIGHT
+   V
+1100110011001100
+OBS:0, POS:3, REW:0.0, DON:False, T:3
+
+MOVE_RIGHT
+    V
+1100110011001100
+OBS:1, POS:4, REW:0.0, DON:False, T:4
+
+MOVE_RIGHT
+     V
+1100110011001100
+OBS:1, POS:5, REW:0.0, DON:False, T:5
+
+MOVE_RIGHT
+      V
+1100110011001100
+OBS:0, POS:6, REW:0.0, DON:False, T:6
+
+MOVE_RIGHT
+       V
+1100110011001100
+OBS:0, POS:7, REW:0.0, DON:False, T:7
+
+MOVE_RIGHT
+        V
+1100110011001100
+OBS:1, POS:8, REW:0.0, DON:False, T:8
+
+MOVE_RIGHT
+         V
+1100110011001100
+OBS:1, POS:9, REW:0.0, DON:False, T:9
+
+MOVE_RIGHT
+          V
+1100110011001100
+OBS:0, POS:10, REW:0.0, DON:False, T:10
+
+MOVE_RIGHT
+           V
+1100110011001100
+OBS:0, POS:11, REW:0.0, DON:False, T:11
+
+MOVE_RIGHT
+            V
+1100110011001100
+OBS:1, POS:12, REW:0.0, DON:False, T:12
+
+MOVE_RIGHT
+             V
+1100110011001100
+OBS:1, POS:13, REW:0.0, DON:False, T:13
+
+MOVE_RIGHT
+              V
+1100110011001100
+OBS:0, POS:14, REW:0.0, DON:False, T:14
+
+MOVE_RIGHT
+               V
+1100110011001100
+OBS:0, POS:15, REW:0.0, DON:False, T:15
+
+MOVE_RIGHT
+                V
+1100110011001100
+OBS:2, POS:16, REW:0.0, DON:False, T:16
+
+MOVE_RIGHT
+                 V
+1100110011001100
+OBS:2, POS:17, REW:0.0, DON:False, T:17
+
+HALT_1
+                 V
+1100110011001100
+OBS:None, POS:17, REW:1.0, DON:True, T:18
+
+training on tasks up to size 64
+epoch    1 | mean_reward +0.120 | accuracy 0.560
+epoch  100 | mean_reward +0.453 | accuracy 0.727
+epoch  200 | mean_reward +0.327 | accuracy 0.663
+epoch  300 | mean_reward +0.293 | accuracy 0.647
+epoch  400 | mean_reward +0.407 | accuracy 0.703
+epoch  500 | mean_reward +0.473 | accuracy 0.737
+epoch  600 | mean_reward +0.620 | accuracy 0.810
+Saved checkpoint to checkpoints\identical sequences-3600EPOCHS.pt
+--------------------
+TASK NAME: identical_seq_15, TARGET: 1
+
+V
+11001100100100111100110010010011
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+MOVE_RIGHT
+ V
+11001100100100111100110010010011
+OBS:1, POS:1, REW:0.0, DON:False, T:1
+
+MOVE_RIGHT
+  V
+11001100100100111100110010010011
+OBS:0, POS:2, REW:0.0, DON:False, T:2
+
+MOVE_RIGHT
+   V
+11001100100100111100110010010011
+OBS:0, POS:3, REW:0.0, DON:False, T:3
+
+MOVE_RIGHT
+    V
+11001100100100111100110010010011
+OBS:1, POS:4, REW:0.0, DON:False, T:4
+
+MOVE_RIGHT
+     V
+11001100100100111100110010010011
+OBS:1, POS:5, REW:0.0, DON:False, T:5
+
+MOVE_RIGHT
+      V
+11001100100100111100110010010011
+OBS:0, POS:6, REW:0.0, DON:False, T:6
+
+MOVE_RIGHT
+       V
+11001100100100111100110010010011
+OBS:0, POS:7, REW:0.0, DON:False, T:7
+
+MOVE_RIGHT
+        V
+11001100100100111100110010010011
+OBS:1, POS:8, REW:0.0, DON:False, T:8
+
+MOVE_RIGHT
+         V
+11001100100100111100110010010011
+OBS:0, POS:9, REW:0.0, DON:False, T:9
+
+MOVE_RIGHT
+          V
+11001100100100111100110010010011
+OBS:0, POS:10, REW:0.0, DON:False, T:10
+
+MOVE_RIGHT
+           V
+11001100100100111100110010010011
+OBS:1, POS:11, REW:0.0, DON:False, T:11
+
+MOVE_RIGHT
+            V
+11001100100100111100110010010011
+OBS:0, POS:12, REW:0.0, DON:False, T:12
+
+MOVE_RIGHT
+             V
+11001100100100111100110010010011
+OBS:0, POS:13, REW:0.0, DON:False, T:13
+
+MOVE_RIGHT
+              V
+11001100100100111100110010010011
+OBS:1, POS:14, REW:0.0, DON:False, T:14
+
+MOVE_RIGHT
+               V
+11001100100100111100110010010011
+OBS:1, POS:15, REW:0.0, DON:False, T:15
+
+MOVE_RIGHT
+                V
+11001100100100111100110010010011
+OBS:1, POS:16, REW:0.0, DON:False, T:16
+
+MOVE_RIGHT
+                 V
+11001100100100111100110010010011
+OBS:1, POS:17, REW:0.0, DON:False, T:17
+
+MOVE_RIGHT
+                  V
+11001100100100111100110010010011
+OBS:0, POS:18, REW:0.0, DON:False, T:18
+
+MOVE_RIGHT
+                   V
+11001100100100111100110010010011
+OBS:0, POS:19, REW:0.0, DON:False, T:19
+
+MOVE_RIGHT
+                    V
+11001100100100111100110010010011
+OBS:1, POS:20, REW:0.0, DON:False, T:20
+
+MOVE_RIGHT
+                     V
+11001100100100111100110010010011
+OBS:1, POS:21, REW:0.0, DON:False, T:21
+
+MOVE_RIGHT
+                      V
+11001100100100111100110010010011
+OBS:0, POS:22, REW:0.0, DON:False, T:22
+
+MOVE_RIGHT
+                       V
+11001100100100111100110010010011
+OBS:0, POS:23, REW:0.0, DON:False, T:23
+
+MOVE_RIGHT
+                        V
+11001100100100111100110010010011
+OBS:1, POS:24, REW:0.0, DON:False, T:24
+
+MOVE_RIGHT
+                         V
+11001100100100111100110010010011
+OBS:0, POS:25, REW:0.0, DON:False, T:25
+
+MOVE_RIGHT
+                          V
+11001100100100111100110010010011
+OBS:0, POS:26, REW:0.0, DON:False, T:26
+
+MOVE_RIGHT
+                           V
+11001100100100111100110010010011
+OBS:1, POS:27, REW:0.0, DON:False, T:27
+
+MOVE_RIGHT
+                            V
+11001100100100111100110010010011
+OBS:0, POS:28, REW:0.0, DON:False, T:28
+
+MOVE_RIGHT
+                             V
+11001100100100111100110010010011
+OBS:0, POS:29, REW:0.0, DON:False, T:29
+
+MOVE_RIGHT
+                              V
+11001100100100111100110010010011
+OBS:1, POS:30, REW:0.0, DON:False, T:30
+
+MOVE_RIGHT
+                               V
+11001100100100111100110010010011
+OBS:1, POS:31, REW:0.0, DON:False, T:31
+
+MOVE_RIGHT
+                                V
+11001100100100111100110010010011
+OBS:2, POS:32, REW:0.0, DON:False, T:32
+
+MOVE_RIGHT
+                                 V
+11001100100100111100110010010011
+OBS:2, POS:33, REW:0.0, DON:False, T:33
+
+RESET
+V
+11001100100100111100110010010011
+OBS:1, POS:0, REW:0.0, DON:False, T:34
+
+HALT_0
+V
+11001100100100111100110010010011
+OBS:None, POS:0, REW:-1.0, DON:True, T:35
+
+training on tasks up to size 128
+epoch    1 | mean_reward +0.013 | accuracy 0.507
+epoch  100 | mean_reward +0.387 | accuracy 0.693
+epoch  200 | mean_reward +0.467 | accuracy 0.733
+epoch  300 | mean_reward +0.493 | accuracy 0.747
+epoch  400 | mean_reward +0.507 | accuracy 0.753
+epoch  500 | mean_reward +0.533 | accuracy 0.767
+epoch  600 | mean_reward +0.453 | accuracy 0.727
+Saved checkpoint to checkpoints\identical sequences-3600EPOCHS.pt
+--------------------
+TASK NAME: identical_seq_30, TARGET: 1
+
+V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:1, POS:0, REW:N/A, DON:False, T:0
+
+MOVE_RIGHT
+ V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:1, POS:1, REW:0.0, DON:False, T:1
+
+MOVE_RIGHT
+  V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:0, POS:2, REW:0.0, DON:False, T:2
+
+MOVE_RIGHT
+   V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:0, POS:3, REW:0.0, DON:False, T:3
+
+MOVE_RIGHT
+    V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:1, POS:4, REW:0.0, DON:False, T:4
+
+MOVE_RIGHT
+     V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:1, POS:5, REW:0.0, DON:False, T:5
+
+MOVE_RIGHT
+      V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:0, POS:6, REW:0.0, DON:False, T:6
+
+MOVE_RIGHT
+       V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:0, POS:7, REW:0.0, DON:False, T:7
+
+MOVE_RIGHT
+        V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:1, POS:8, REW:0.0, DON:False, T:8
+
+MOVE_RIGHT
+         V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:0, POS:9, REW:0.0, DON:False, T:9
+
+MOVE_RIGHT
+          V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:0, POS:10, REW:0.0, DON:False, T:10
+
+MOVE_RIGHT
+           V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:1, POS:11, REW:0.0, DON:False, T:11
+
+MOVE_RIGHT
+            V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:0, POS:12, REW:0.0, DON:False, T:12
+
+MOVE_RIGHT
+             V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:0, POS:13, REW:0.0, DON:False, T:13
+
+MOVE_RIGHT
+              V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:1, POS:14, REW:0.0, DON:False, T:14
+
+MOVE_RIGHT
+               V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:1, POS:15, REW:0.0, DON:False, T:15
+
+MOVE_RIGHT
+                V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:0, POS:16, REW:0.0, DON:False, T:16
+
+MOVE_RIGHT
+                 V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:0, POS:17, REW:0.0, DON:False, T:17
+
+HALT_0
+                 V
+11001100100100110011111001000011100110010010011001111100100001
+OBS:None, POS:17, REW:-1.0, DON:True, T:18

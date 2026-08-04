@@ -1,0 +1,1 @@
+{"_step":59,"train_epoch":100,"_runtime":373,"max_size":64,"_timestamp":1.7845208869900203e+09,"test_mean_steps":1.4933333333333334,"task_name":"parity","train_accuracy":0.5533333333333333,"test_timeout_rate":0,"train_mean_reward":[0.10666666666666667],"test_overall_accuracy":0.5033333333333333,"_wandb":{"runtime":373}}

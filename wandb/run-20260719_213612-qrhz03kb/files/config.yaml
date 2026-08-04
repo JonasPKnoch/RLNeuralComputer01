@@ -1,0 +1,97 @@
+_wandb:
+    value:
+        cli_version: 0.28.1
+        e:
+            g730pl3dlom7c3nky6wust68vy6bhksg:
+                args:
+                    - --use-wandb
+                    - "True"
+                codePath: training_routine.py
+                codePathLocal: training_routine.py
+                cpu_count: 4
+                cpu_count_logical: 8
+                cudaVersion: "13.0"
+                disk:
+                    /:
+                        total: "510599573504"
+                        used: "502871252992"
+                email: jpk@csd.uoc.gr
+                executable: C:\Users\Erin\Desktop\RLNeuralComputer01\.venv\Scripts\python.exe
+                git:
+                    commit: 42b5cfc34c618ebe4e4fafa23b15c9bdbb2bfc49
+                    remote: https://github.com/JonasPKnoch/RLNeuralComputer01.git
+                gpu: NVIDIA GeForce GTX 1070
+                gpu_count: 2
+                gpu_nvidia:
+                    - architecture: Pascal
+                      cudaCores: 2048
+                      memoryTotal: "8589934592"
+                      name: NVIDIA GeForce GTX 1070
+                      uuid: GPU-ee4724e9-2bf6-ecb4-78a0-45801051a16e
+                    - architecture: Pascal
+                      cudaCores: 2048
+                      memoryTotal: "8589934592"
+                      name: NVIDIA GeForce GTX 1070
+                      uuid: GPU-daa9728c-1265-2d34-07ee-721883163ae5
+                host: MSI
+                memory:
+                    total: "68671180800"
+                os: Windows-10-10.0.19045-SP0
+                program: C:\Users\Erin\Desktop\RLNeuralComputer01\training_routine.py
+                python: CPython 3.14.4
+                root: C:\Users\Erin\Desktop\RLNeuralComputer01
+                startedAt: "2026-07-20T03:36:12.718887Z"
+                writerId: g730pl3dlom7c3nky6wust68vy6bhksg
+        m: []
+        python_version: 3.14.4
+        t:
+            "1":
+                - 1
+                - 100
+            "2":
+                - 1
+                - 100
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.14.4
+            "5": 0.28.1
+            "8":
+                - 3
+            "12": 0.28.1
+            "13": windows-amd64
+batch-size:
+    value: 16
+device:
+    value: cpu
+doublings:
+    value: 5
+embedding-dim:
+    value: 16
+entropy-coef:
+    value: 0.01
+epochs_per_size:
+    value: 100
+gamma:
+    value: 0.99
+hidden-dim:
+    value: 64
+initial-task-size:
+    value: 4
+log-every:
+    value: 10
+lr:
+    value: 0.001
+max-steps:
+    value: 64
+num-tasks:
+    value: 300
+seed:
+    value: 0
+step-penalty:
+    value: 0
+task_name:
+    value: first equals last
+value-coef:
+    value: 0.5

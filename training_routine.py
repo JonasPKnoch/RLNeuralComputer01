@@ -5,6 +5,7 @@ import random
 
 import numpy as np
 import torch
+from datetime import datetime
 import torch.optim as optim
 
 import tasks
@@ -16,13 +17,9 @@ from rollout import run_episode
 from utils import set_seed, save_checkpoint
 
 TASK_CORPUS = {
-    "2-bit sorted" : tasks.generate_2bit_sorted_tasks,
-    "1-bit sorted" : tasks.generate_1bit_sorted_tasks,
-    "identical sequences" : tasks.generate_identical_seq_tasks,
+    #"identical sequences" : tasks.generate_identical_seq_tasks,
     "palindrome" : tasks.generate_palindrome_tasks,
     "first equals last" : tasks.generate_first_equals_last_tasks,
-    "parity" : tasks.generate_parity_tasks,
-    "contains 1" : tasks.generate_contains_one_tasks,
 }
 
 def train_increasing_tasks(
@@ -30,9 +27,9 @@ def train_increasing_tasks(
     task_name,
     tasks_generator,
     env: TapeEnvironment,
-    num_tasks: int = 300,
+    num_tasks: int = 400,
     initial_task_size: int = 4,
-    epochs_per_size: int = 100,
+    epochs_per_size: int = 400,
     doublings: int = 5,
     tasks_seed: int = 0,
     batch_size: int = 16,
@@ -86,16 +83,16 @@ def main():
     parser.add_argument("--value-coef", type=float, default=0.5)
     parser.add_argument("--entropy-coef", type=float, default=0.01)
     parser.add_argument("--initial-task-size", type=int, default=4)
-    parser.add_argument("--epochs_per_size", type=int, default=100)
-    parser.add_argument("--doublings", type=int, default=5)
+    parser.add_argument("--epochs_per_size", type=int, default=600)
+    parser.add_argument("--doublings", type=int, default=6)
     parser.add_argument("--max-steps", type=int, default=64, help="max actions per episode before forced timeout")
     parser.add_argument("--step-penalty", type=float, default=0.0, help="reward subtracted per non-halt action")
-    parser.add_argument("--hidden-dim", type=int, default=64)
+    parser.add_argument("--hidden-dim", type=int, default=128)
     parser.add_argument("--embedding-dim", type=int, default=16)
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--device", type=str, default="cpu")
-    parser.add_argument("--log-every", type=int, default=10)
-    parser.add_argument("--use_wandb", type=bool, default=False)
+    parser.add_argument("--log-every", type=int, default=100)
+    parser.add_argument("--use-wandb", type=bool, default=False)
     args = parser.parse_args()
 
     set_seed(args.seed)
@@ -106,6 +103,10 @@ def main():
         step_penalty=args.step_penalty,
     )
     
+    wandb_group_name = None
+    if args.use_wandb:
+      wandb_group_name = f"Training Series: {str(datetime.now())}"  
+
     for task_name, task_generator in TASK_CORPUS.items():
         print(f"training a new agent on {task_name} task")
         agent = RecurrentAgent(
@@ -121,6 +122,7 @@ def main():
                 entity="jpknoch-university-of-crete",
                 project="RL_Neural_Computing_01",
                 name=f"{task_name}-{random.randint(0, 9999):04d}-TN{args.num_tasks}-{args.epochs_per_size*args.doublings}EP",
+                group=wandb_group_name,
                 config={
                     "task_name": task_name,
                     "num-tasks": args.num_tasks,

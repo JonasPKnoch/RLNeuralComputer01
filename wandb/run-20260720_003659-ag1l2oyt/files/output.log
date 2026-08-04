@@ -1,0 +1,47 @@
+training on tasks up to size 4
+Traceback (most recent call last):
+  File "C:\Users\Erin\Desktop\RLNeuralComputer01\training_routine.py", line 170, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Erin\Desktop\RLNeuralComputer01\training_routine.py", line 147, in main
+    train_increasing_tasks(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        agent,
+        ^^^^^^
+    ...<16 lines>...
+        wandb_run=wandbrun,
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Erin\Desktop\RLNeuralComputer01\training_routine.py", line 54, in train_increasing_tasks
+    _, size_history = train(
+                      ~~~~~^
+        agent, tasks, task_name, env, epochs_per_size, batch_size, lr, gamma, value_coef,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        entropy_coef, device, log_every, checkpoint_path, wandb_run)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Erin\Desktop\RLNeuralComputer01\train.py", line 81, in train
+    agent.to(device)
+    ~~~~~~~~^^^^^^^^
+  File "C:\Users\Erin\Desktop\RLNeuralComputer01\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1383, in to
+    return self._apply(convert)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Erin\Desktop\RLNeuralComputer01\.venv\Lib\site-packages\torch\nn\modules\module.py", line 933, in _apply
+    module._apply(fn)
+    ~~~~~~~~~~~~~^^^^
+  File "C:\Users\Erin\Desktop\RLNeuralComputer01\.venv\Lib\site-packages\torch\nn\modules\module.py", line 964, in _apply
+    param_applied = fn(param)
+  File "C:\Users\Erin\Desktop\RLNeuralComputer01\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1369, in convert
+    return t.to(
+           ~~~~^
+        device,
+        ^^^^^^^
+        dtype if t.is_floating_point() or t.is_complex() else None,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        non_blocking,
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Erin\Desktop\RLNeuralComputer01\.venv\Lib\site-packages\torch\cuda\__init__.py", line 522, in _lazy_init
+    raise AssertionError("Torch not compiled with CUDA enabled")
+AssertionError: Torch not compiled with CUDA enabled

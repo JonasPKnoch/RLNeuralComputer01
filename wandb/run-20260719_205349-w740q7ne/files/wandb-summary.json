@@ -1,0 +1,1 @@
+{"_runtime":488,"_wandb":{"runtime":488},"train_mean_reward":[0.7333333333333333],"test_mean_steps":5.296666666666667,"test_timeout_rate":0,"train_epoch":100,"_timestamp":1.784516519375558e+09,"task_name":"2-bit sorted","train_accuracy":0.8666666666666667,"_step":59,"max_size":64,"test_overall_accuracy":0.86}
